@@ -1,5 +1,17 @@
 # Hi, I'm Raj Rajeshwar Singh Hada 👋
 
-I'm getting started with GitHub and learning Data Structures and Algorithms.
+I'm starting my GitHub journey and learning **Data Structures and Algorithms (DSA)**.
 
-I'm looking forward to learning, practicing, and sharing my progress here.
+## Learning Goals
+
+- Arrays
+- Strings
+- Linked Lists
+- Stacks and Queues
+- Trees and Graphs
+- Recursion
+- Dynamic Programming
+
+## My Journey
+
+I will use GitHub to save my DSA solutions and track my progress regularly.
